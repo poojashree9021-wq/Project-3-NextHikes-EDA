@@ -1,0 +1,19 @@
+Column,Expected_Type,Description
+customer_id,String,Unique or identifiable customer reference
+age,Integer,Customer age
+gender,Categorical,Customer gender
+city,Categorical,Customer city
+state,Categorical,Customer state
+customer_segment,Categorical,Customer segment classification
+order_id,String,Order identifier
+order_date,Datetime,Date of order placement
+product_category,Categorical,Main product category
+product_subcategory,Categorical,Product subcategory
+product_price,Float,Original product price
+quantity,Integer,Quantity purchased
+discount_percentage,Float,Discount percentage applied
+final_price,Float,Recorded final transaction price
+payment_method,Categorical,Payment method used
+shipping_type,Categorical,Shipping method
+delivery_days,Integer,Delivery duration in days
+return_status,Categorical,Return status of transaction or product

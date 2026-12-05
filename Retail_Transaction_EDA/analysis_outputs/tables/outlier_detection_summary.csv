@@ -1,0 +1,7 @@
+Variable,Valid_Records,IQR_Outliers,ZScore_Outliers,Modified_ZScore_Outliers,Percentile_Outliers
+age,100000,0,0,0,0
+product_price,100000,0,0,0,1999
+quantity,100000,0,0,0,0
+discount_percentage,100000,0,0,0,0
+final_price,100000,1335,503,580,2000
+delivery_days,100000,0,0,0,0

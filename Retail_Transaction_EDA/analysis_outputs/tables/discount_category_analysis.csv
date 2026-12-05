@@ -1,0 +1,43 @@
+product_category,Discount_Group,Transaction_Count,Average_Final_Price,Average_Quantity
+Beauty,0-5%,3206,72928.03,2.5
+Beauty,5-10%,2592,70167.36,2.5
+Beauty,10-15%,2702,65128.2,2.51
+Beauty,15-20%,2698,61099.1,2.5
+Beauty,20-25%,2634,57873.82,2.48
+Beauty,25-30%,2681,55350.26,2.54
+Beauty,Above 30%,0,,
+Electronics,0-5%,3218,73734.11,2.48
+Electronics,5-10%,2751,70157.31,2.5
+Electronics,10-15%,2598,64795.27,2.48
+Electronics,15-20%,2706,62932.2,2.51
+Electronics,20-25%,2631,58105.01,2.48
+Electronics,25-30%,2672,54095.27,2.52
+Electronics,Above 30%,0,,
+Fashion,0-5%,3274,73241.59,2.52
+Fashion,5-10%,2632,68451.89,2.48
+Fashion,10-15%,2681,65939.57,2.47
+Fashion,15-20%,2697,61594.01,2.5
+Fashion,20-25%,2653,58830.69,2.53
+Fashion,25-30%,2676,53934.66,2.51
+Fashion,Above 30%,0,,
+Grocery,0-5%,3180,74226.55,2.53
+Grocery,5-10%,2649,70396.57,2.54
+Grocery,10-15%,2678,64899.89,2.49
+Grocery,15-20%,2671,63499.65,2.52
+Grocery,20-25%,2721,57205.43,2.46
+Grocery,25-30%,2693,52725.88,2.46
+Grocery,Above 30%,0,,
+Health,0-5%,3267,73364.02,2.49
+Health,5-10%,2708,68189.75,2.51
+Health,10-15%,2749,65048.99,2.49
+Health,15-20%,2686,62256.25,2.52
+Health,20-25%,2721,56621.52,2.47
+Health,25-30%,2727,54706.65,2.48
+Health,Above 30%,0,,
+Home & Kitchen,0-5%,3219,74501.63,2.52
+Home & Kitchen,5-10%,2731,71391.38,2.49
+Home & Kitchen,10-15%,2743,66689.84,2.51
+Home & Kitchen,15-20%,2675,62319.42,2.5
+Home & Kitchen,20-25%,2770,58328.25,2.53
+Home & Kitchen,25-30%,2710,54035.75,2.51
+Home & Kitchen,Above 30%,0,,

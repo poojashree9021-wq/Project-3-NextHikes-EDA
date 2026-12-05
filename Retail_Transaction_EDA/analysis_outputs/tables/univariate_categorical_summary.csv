@@ -1,0 +1,60 @@
+Variable,Category,Frequency,Percentage
+gender,Male,50111,50.11
+gender,Female,49889,49.89
+city,Hyderabad,10150,10.15
+city,Ahmedabad,10057,10.06
+city,Bangalore,10047,10.05
+city,Mumbai,10015,10.02
+city,Chennai,9993,9.99
+city,Noida,9964,9.96
+city,Delhi,9962,9.96
+city,Kolkata,9955,9.96
+city,Pune,9937,9.94
+city,Jaipur,9920,9.92
+state,Maharashtra,19952,19.95
+state,Telangana,10150,10.15
+state,Gujarat,10057,10.06
+state,Karnataka,10047,10.05
+state,Tamil Nadu,9993,9.99
+state,Uttar Pradesh,9964,9.96
+state,Delhi,9962,9.96
+state,West Bengal,9955,9.96
+state,Rajasthan,9920,9.92
+customer_segment,New,33488,33.49
+customer_segment,Regular,33361,33.36
+customer_segment,Premium,33151,33.15
+product_category,Health,16858,16.86
+product_category,Home & Kitchen,16848,16.85
+product_category,Fashion,16613,16.61
+product_category,Grocery,16592,16.59
+product_category,Electronics,16576,16.58
+product_category,Beauty,16513,16.51
+product_subcategory,Protein Powder,5668,5.67
+product_subcategory,Supplements,5657,5.66
+product_subcategory,Shampoo,5578,5.58
+product_subcategory,Organic Rice,5567,5.57
+product_subcategory,Snacks,5548,5.55
+product_subcategory,Vitamins,5533,5.53
+product_subcategory,Face Cream,5512,5.51
+product_subcategory,Pulses,5477,5.48
+product_subcategory,Perfume,5423,5.42
+product_subcategory,Jeans,4278,4.28
+product_subcategory,Headphones,4265,4.26
+product_subcategory,Blender,4255,4.25
+product_subcategory,Cookware,4219,4.22
+product_subcategory,Vacuum Cleaner,4199,4.2
+product_subcategory,Smartphone,4198,4.2
+product_subcategory,Microwave,4175,4.17
+product_subcategory,Shoes,4145,4.15
+product_subcategory,Men T-Shirt,4132,4.13
+product_subcategory,Tablet,4070,4.07
+product_subcategory,Women Dress,4058,4.06
+product_subcategory,Laptop,4043,4.04
+payment_method,Credit Card,25307,25.31
+payment_method,UPI,25139,25.14
+payment_method,Cash on Delivery,24994,24.99
+payment_method,Debit Card,24560,24.56
+shipping_type,Express,50008,50.01
+shipping_type,Standard,49992,49.99
+return_status,No,85189,85.19
+return_status,Yes,14811,14.81

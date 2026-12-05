@@ -1,0 +1,5 @@
+shipping_type,return_status,Transaction_Count,Average_Delivery_Days,Median_Delivery_Days
+Express,No,42551,5.5,5.0
+Express,Yes,7457,5.51,5.0
+Standard,No,42638,5.51,6.0
+Standard,Yes,7354,5.51,6.0

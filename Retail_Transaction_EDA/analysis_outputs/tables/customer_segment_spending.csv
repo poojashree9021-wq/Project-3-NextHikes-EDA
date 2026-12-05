@@ -1,0 +1,4 @@
+customer_segment,Transaction_Count,Mean_Spending,Median_Spending,Standard_Deviation
+New,33488,63766.75,49224.52,49878.81
+Premium,33151,64430.45,50273.88,49978.06
+Regular,33361,64303.15,49767.84,50050.24
